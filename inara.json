@@ -1,0 +1,17 @@
+{
+  "header": {
+    "appName": "EDCC",
+    "appVersion": "1.0",
+    "isDeveloped": true,
+    "APIkey": "[REDACTED]"
+  },
+  "events": [
+    {
+      "eventName": "getStarSystem",
+      "eventTimestamp": "2025-01-01T00:00:00Z",
+      "eventData": {
+        "starSystemName": ""
+      }
+    }
+  ]
+}
